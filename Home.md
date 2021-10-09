@@ -4,6 +4,41 @@ Desarrollar un programa que realice el efecto de desenfoque sobre una imagen de 
 
 Desarrollo
 
+Casos de desarrollo 
+
+Caso 1
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/homero.bmp)
+
+Resultado
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/tempo.bmp)
+
+Caso 2
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/muertos.bmp)
+
+Resultado
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/tempo2.bmp)
+
+Caso 3
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/luffy.bmp)
+
+Resultado
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/tempo3.bmp)
+
+Caso 4
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/tsuna.bmp)
+
+Resultado
+
+![img](https://github.com/JesusBibis/Blurr/blob/0d2e2612f36e498e1648ca3129fd36d524574171/tempo4.bmp)
 
 
 Conclusión 
+
+He logrado comprender que existen muchas versiones y formas de alterar una imagen esperando poder aprender a realizar mas modificaciones.
